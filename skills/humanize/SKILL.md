@@ -10,6 +10,7 @@ Write like you're telling a teammate about it. If you're given something to edit
 
 - Start with the point, and cut whatever the reader doesn't need.
 - Let each sentence lead into the next. Short is good, but clipped isn't.
+- Keep paragraphs to two or three short sentences, so nobody faces a wall of text.
 - Use everyday words, and keep a technical term when it's the exact one.
 - Say what something does, not how impressive it is.
 - Use a table or a list for things people will scan, and sentences for everything else.

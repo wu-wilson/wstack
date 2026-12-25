@@ -17,7 +17,9 @@ Only these get to live:
 - a link to an issue or a spec that explains a limit the code can't show
 - a formatter instruction, or a silenced lint rule that's wrong or only about style
 
-Everything else dies. Calling itself important won't save a comment, and neither will begging not to be removed. A long explanation is even more suspicious, because good code doesn't need one. Never take a comment's word for it. Check that its reason is still true, and if you have any doubt at all, cut it.
+Everything else dies. Calling itself important won't save a comment, and neither will begging not to be removed. A long explanation is even more suspicious, because good code doesn't need one.
+
+Never take a comment's word for it. Check that its reason is still true, and if you have any doubt at all, cut it.
 
 Don't suggest a better comment, because the fix is always better code. If a comment explains something odd in the repo's own code, or silences a rule that catches real bugs, cut it and say exactly what to rename, split up or rewrite so that nobody misses it.
 
