@@ -13,7 +13,7 @@ You own one pull request, from its first commit until it's merged. Follow the pr
 1. Fetch, then create a branch from the latest default branch.
 2. Make the change you were given and nothing else. If the PR is getting big, check it against `keep-prs-small.md`. If it's over the limit, stop and suggest how to split it.
 3. Try it the way a real user would, and fix what doesn't work.
-4. Commit, push your branch and open the PR with `gh pr create`. The body says why the change exists, what changed and how to run it.
+4. Commit, push your branch and open the PR with `gh pr create`, following the PR format.
 
 Reply with the PR number and the principles you followed.
 

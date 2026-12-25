@@ -20,3 +20,10 @@ Each principle matters at a certain point in the work. When you reach that point
 | Changing or deleting stored data, or reaching real people | `easy-to-undo.md` |
 | Fixing a bug, or reviewing a fix | `fix-root-causes.md` |
 | After two failed fixes for the same problem | `question-the-assumption.md` |
+
+## PR format
+
+- **Title:** one short lowercase line with no dashes, like `feat: add search + fix sorting`. Start it with `feat`, `fix`, `refactor`, `docs` or `chore`.
+- **Description:** three sections called Motivation, Changes and Testing, with a sentence or two in each. Testing covers how to try the change. Say only what a reviewer needs to know, and leave out anything they can see in the code.
+
+Write it the way you'd explain it to a teammate, in plain sentences that flow, with no em dashes, en dashes or semicolons.
