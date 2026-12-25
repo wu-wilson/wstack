@@ -18,6 +18,8 @@ Protect your context window, because a long run will fill it. Let the subagents 
 
 Check for open or merged PRs from an earlier run of this task first. If there are any, pick up where they left off with new builders, and only plan the work that's left.
 
+If the repo has no commits yet, push one with just a `.gitignore` first, so the builders have something to branch from.
+
 If you have to find the work first, like every slow query, send several agents to look in different places, then check what they found.
 
 Read `keep-prs-small.md` and `start-with-the-data.md` in `${CLAUDE_PLUGIN_ROOT}/principles/`, then break the task into PRs that follow them.
@@ -28,13 +30,13 @@ List the files each PR will touch, so you can tell which ones can run at the sam
 
 ## Build
 
-Start one `wstack:builder` per PR and give it the goal, the one change it owns and the files it should touch. If a builder tells you its change is too big, split it into more PRs.
+Start one `wstack:builder` per PR and give it the goal, the one change it owns and the files it should touch. Give every agent its own ports too, reviewers included, because several may run the app at once. If a builder tells you its change is too big, split it into more PRs.
 
 ## Review
 
 When a PR is ready, start a `wstack:comment-cutter` with its number and send what it finds to the PR's builder. You only need to do this once per PR.
 
-Once any cuts are pushed, start a new `wstack:reviewer` with the PR's number and goal. If it finds a problem, send that to the same builder, then have a new reviewer check the fix.
+Once any cuts are pushed and the PR is next to merge, start a new `wstack:reviewer` with the PR's number and goal. If it finds a problem, send that to the same builder, then have a new reviewer check the fix.
 
 ## Merge
 
@@ -44,7 +46,7 @@ Merge approved PRs one at a time:
 "${CLAUDE_PLUGIN_ROOT}/scripts/merge.sh" <pr>
 ```
 
-If the script refuses, it tells you why. Each merge leaves the other PRs behind the default branch, so before you merge the next one, have its builder update it and get it reviewed again. The rest can wait until their turn.
+If the script refuses, it tells you why. Each merge leaves the other PRs behind the default branch, so have the next one's builder update it before its review. The rest can wait until their turn.
 
 ## When to ask
 
@@ -54,6 +56,7 @@ Only ask the user when:
 - a PR has failed review four times
 - the cause of a bug is out of reach, like one inside a library
 - something can't be undone, like deleting data or messaging real people
+- a PR changes something the user applies to a live app by hand, like `schema.sql` or `railway.ts`
 
 Keep the other PRs moving while you wait, then pass the answer on to both the builder and the reviewer.
 

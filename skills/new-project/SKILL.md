@@ -58,3 +58,8 @@ Keep routes thin. A route checks its input, calls a service and sends back the r
 ## CLAUDE.md
 
 Use the headings What This Is, Architecture, Key Decisions and Do NOT. Only write down what's specific to the project, and add to it as decisions get made.
+
+Start Do NOT with these two:
+
+- Write test files or install testing libraries.
+- Add GitHub CI.
