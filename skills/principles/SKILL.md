@@ -29,6 +29,7 @@ Some work also has a skill to follow, in `${CLAUDE_PLUGIN_ROOT}/skills/`:
 | For | Follow |
 | --- | --- |
 | Any UI | `design/SKILL.md` |
+| An app's client, server or scheduled jobs | `app-patterns/SKILL.md` |
 | A README | `readme/SKILL.md` |
 | Anything people will read, like PRs, PR comments, docs and UI copy | `humanize/SKILL.md` |
 

@@ -32,6 +32,7 @@ A passing build isn't proof. What counts depends on the change:
 | Command | Its real output |
 | Screen | What screenshots of the changed flow show, at every size and in every engine from `design/SKILL.md` |
 | Saved data | The value read back |
+| Anything that can fail | What the user sees and what gets logged when it does |
 | Bug fix | The bug happening before the change, and not after |
 | Speed | The same measurement before and after |
 
