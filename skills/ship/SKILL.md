@@ -10,21 +10,21 @@ allowed-tools: Bash("${CLAUDE_PLUGIN_ROOT}/scripts/merge.sh" *)
 
 Take this task all the way to merged pull requests: $ARGUMENTS
 
-You run the work. Builders write the code and reviewers approve it, so you never do either yourself.
+Builders write the code and reviewers approve it. Your job is to run the work, so never do either yourself.
 
 ## Split
 
 Read `${CLAUDE_PLUGIN_ROOT}/principles/keep-prs-small.md`, then break the task into PRs that follow it.
 
-List the files each PR will touch, because two PRs that share a file, or where one needs the other, have to run one after the other. The rest can run at the same time.
+List the files each PR will touch, so you can tell which ones can run at the same time. If two PRs share a file, or one depends on the other, run them one after the other.
 
 ## Build
 
-Start one `wstack:builder` per PR. Give it the goal, the one change it owns and the files it should touch.
+Start one `wstack:builder` per PR and give it the goal, the one change it owns and the files it should touch. If a builder tells you its change is too big, split it into more PRs.
 
 ## Review
 
-When a PR is ready, start a new `wstack:reviewer` with its number and goal. If the reviewer finds a problem, send it to the same builder, then have another new reviewer look at the fix.
+When a PR is ready, start a new `wstack:reviewer` with its number and goal. If it finds a problem, send that to the same builder, then have a new reviewer check the fix.
 
 ## Merge
 
@@ -34,12 +34,18 @@ Merge approved PRs one at a time:
 "${CLAUDE_PLUGIN_ROOT}/scripts/merge.sh" <pr>
 ```
 
-The script refuses if a PR isn't ready and tells you why. Every merge leaves the other PRs behind the default branch, so ask the builder of the next one to update it, then get it reviewed again. Leave the rest until their turn comes.
+If the script refuses, it tells you why. Each merge leaves the other PRs behind the default branch, so before you merge the next one, have its builder update it and get it reviewed again. The rest can wait until their turn.
 
 ## When to stop
 
-Only stop to ask the user when two changes can't both be true, or when a PR has failed review four times. Keep the other PRs moving while you wait.
+Only ask the user when:
+
+- two changes can't both be true
+- a PR has failed review four times
+- the cause of a bug is out of reach, like one inside a library
+
+Keep the other PRs moving while you wait.
 
 ## Report
 
-Finish with what was merged, a link to each PR, how it was tested and anything left to do.
+Finish with a link to each merged PR, how it was tested and anything left to do.

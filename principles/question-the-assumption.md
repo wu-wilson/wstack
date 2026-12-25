@@ -1,5 +1,5 @@
 # Question the assumption
 
-Two failed fixes for the same problem usually mean you've misunderstood it, so don't try a third yet.
+When two fixes for the same problem have failed, you've probably misunderstood it, so a third is unlikely to go any better.
 
-Work out what both fixes assumed was true, then run something that tests only that. If the assumption is wrong, go back to the problem with what you've learned. If it's right, show how you know before you try another fix.
+Before you try one, work out what both fixes assumed and run something that tests only that. If the assumption is wrong, rethink the problem with what you've learned. If it holds up, show how you know, then try another fix.
