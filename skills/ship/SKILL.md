@@ -16,6 +16,8 @@ Protect your context window, because a long run will fill it. Let the subagents 
 
 ## Split
 
+Check for open or merged PRs from an earlier run of this task first. If there are any, pick up where they left off with new builders, and only plan the work that's left.
+
 If you have to find the work first, like every slow query, send several agents to look in different places, then check what they found.
 
 Read `${CLAUDE_PLUGIN_ROOT}/principles/keep-prs-small.md`, then break the task into PRs that follow it.
