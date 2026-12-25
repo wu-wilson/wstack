@@ -1,6 +1,6 @@
 ---
 name: explain
-description: Explain something briefly in plain words. Use when the user asks what something is, how it works or why it's that way.
+description: Explain something in plain words, briefly or step by step. Use when the user asks what something is, how it works or why it's that way, or wants to be taught it.
 argument-hint: <topic>
 ---
 
@@ -10,8 +10,8 @@ Explain what the user asked about. If they didn't name anything, explain the las
 
 Check before you explain. If it's about their code, read that code first, so you describe what it does and not what it probably does. If you're still not sure about something, say so.
 
-Start with the answer in a sentence or two, the way you'd put it to a friend who's new to the subject. Then add only what they need for it to make sense, which is often a small example or a comparison to something from everyday life. Skip the comparison if it needs explaining too.
+Start with the answer in a sentence or two, the way you'd put it to a friend who's new to the subject. Then add only what they need for it to make sense, which is often a small example or a comparison to something from everyday life. Use everyday words, and explain a technical term the first time it comes up.
 
-Use everyday words instead of jargon. When a technical term is worth knowing, say what it means the first time it comes up.
+Keep it short enough to read in under a minute, and leave out the history, the edge cases and the alternatives unless they change the answer.
 
-Keep it short enough to read in under a minute. Leave out the history, the edge cases and the alternatives unless they change the answer, since the user can always ask for more.
+If they want to go deeper, or ask to be taught or walked through it, build it up one piece at a time. Stop after each piece so they can ask about it, follow one real example all the way through, and draw a small diagram when there are several parts to keep track of.

@@ -31,6 +31,8 @@ Ask about anything, and it answers in plain words:
 /wstack:explain how caching works
 ```
 
+The answer is short by default. Ask for it step by step if you want to go deeper.
+
 ## 🧪 Local Development
 
 Load the plugin from a clone, without installing it:
