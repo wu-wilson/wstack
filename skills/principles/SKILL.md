@@ -12,5 +12,6 @@ Each principle matters at a certain point in the work. When you reach that point
 | --- | --- |
 | Splitting a task, or when a PR is getting big | `keep-prs-small.md` |
 | Adding to or changing existing code | `delete-first.md` |
+| Handling input or data from outside | `check-at-the-edges.md` |
 | Fixing a bug, or reviewing a fix | `fix-root-causes.md` |
 | After two failed fixes for the same problem | `question-the-assumption.md` |
