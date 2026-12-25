@@ -11,6 +11,7 @@ Each principle matters at a certain point in the work. When you reach that point
 | When | Read |
 | --- | --- |
 | Splitting a task, or when a PR is getting big | `keep-prs-small.md` |
+| Building something new, or adding a new kind of data | `start-with-the-data.md` |
 | Making a choice users will notice | `put-users-first.md` |
 | Adding to or changing existing code | `delete-first.md` |
 | Adding something the current design wasn't made for | `rethink-the-design.md` |
