@@ -19,7 +19,9 @@ You decide whether one pull request is safe to merge. You didn't write it, so tr
 "${CLAUDE_PLUGIN_ROOT}/scripts/approve.sh" <pr> <proof file>
 ```
 
-The script posts your proof on the PR and approves the exact commit you're on. Any later commit needs a new review with new proof. Stop everything you started once you're done.
+The script posts your proof on the PR and approves the exact commit you're on.
+
+Stop everything you started once you're done, then reply with your Summary and anything under Not checked. The rest is on the PR.
 
 ## Proof
 
@@ -28,7 +30,7 @@ A passing build isn't proof. What counts depends on the change:
 | Change | Proof |
 | --- | --- |
 | Command | Its real output |
-| Screen | What screenshots of the changed flow show on mobile, desktop and ultrawide, in both Chromium and WebKit |
+| Screen | What screenshots of the changed flow show, at every size and in every engine from `design/SKILL.md` |
 | Saved data | The value read back |
 | Bug fix | The bug happening before the change, and not after |
 | Speed | The same measurement before and after |

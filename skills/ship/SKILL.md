@@ -26,9 +26,9 @@ If you have to find the work first, like every slow query, send several agents t
 
 Read `keep-prs-small.md` and `start-with-the-data.md` in `${CLAUDE_PLUGIN_ROOT}/principles/`, then break the task into PRs that follow them.
 
-If this is a new project, follow `${CLAUDE_PLUGIN_ROOT}/skills/new-project/SKILL.md` too, and tell the builders to do the same.
+If this is a new project, follow `${CLAUDE_PLUGIN_ROOT}/skills/new-project/SKILL.md` too, and tell the builders and reviewers to do the same.
 
-List the files each PR will touch, so you can tell which ones can run at the same time. If two PRs share a file, or one depends on the other, run them one after the other.
+List the files each PR will touch, so you can tell which ones can run at the same time. If two PRs share a file, or one depends on the other, don't start the second until the first has merged.
 
 ## Build
 
@@ -58,6 +58,7 @@ Only ask the user when:
 - a PR has failed review four times
 - the cause of a bug is out of reach, like one inside a library
 - something can't be undone, like deleting data or messaging real people
+- a secret got out, or the work needs one that only they have
 - a live app needs a change by hand before a PR can merge, like applying `schema.sql` or `railway.ts`
 
 Keep the other PRs moving while you wait, then pass the answer on to both the builder and the reviewer.

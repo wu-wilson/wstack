@@ -21,7 +21,7 @@ runs() {
 }
 
 merges='gh +pr +merge|/pulls/[0-9]+/merge|mergePullRequest'
-approves='approve\.sh"? +[0-9]|/statuses/'
+approves='approve\.sh"? +[0-9]|repos/[^ ]+/statuses/'
 pushes='git +(-[cC] +[^ ]+ +|-[^ ]+ +)*push'
 rest=$'[^;&|\n]*'
 protected='(master|main)'
@@ -34,7 +34,7 @@ if runs "$approves" && [ "$agent" != wstack:reviewer ]; then
   block "Only a wstack:reviewer can approve a PR."
 fi
 
-if runs "$pushes$rest[ :+/]$protected(\$|[[:space:];&|])" ||
+if runs "$pushes$rest[ :+/\"']$protected(\$|[[:space:];&|\"'])" ||
   { runs "$pushes" && [[ $(git -C "$cwd" branch --show-current) =~ ^$protected$ ]]; }; then
   [[ $agent == wstack:* ]] && block "Push to your own branch and open a PR instead."
   jq -n '{hookSpecificOutput: {
