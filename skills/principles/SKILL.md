@@ -24,11 +24,15 @@ Each principle matters at a certain point in the work. When you reach that point
 | Fixing a bug, or reviewing a fix | `fix-root-causes.md` |
 | Trying a third fix for the same problem | `question-the-assumption.md` |
 
-If the work touches the UI, follow `${CLAUDE_PLUGIN_ROOT}/skills/design/SKILL.md` too. For a README, follow `${CLAUDE_PLUGIN_ROOT}/skills/readme/SKILL.md`.
+Some work also has a skill to follow, in `${CLAUDE_PLUGIN_ROOT}/skills/`:
+
+| For | Follow |
+| --- | --- |
+| Any UI | `design/SKILL.md` |
+| A README | `readme/SKILL.md` |
+| Anything people will read, like PRs, docs and UI copy | `humanize/SKILL.md` |
 
 ## PR format
 
 - **Title:** one short lowercase line with no dashes, like `feat: add search + fix sorting`. Start it with `feat`, `fix`, `refactor`, `docs` or `chore`.
 - **Description:** three sections called Motivation, Changes and Testing, with a sentence or two in each. Testing covers how to try the change. Say only what a reviewer needs to know, and leave out anything they can see in the code. Don't add a line about who or what wrote it.
-
-Follow `${CLAUDE_PLUGIN_ROOT}/skills/humanize/SKILL.md` when you write it, and for any docs or UI copy in the PR.

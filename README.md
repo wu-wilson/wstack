@@ -2,7 +2,7 @@
 
 **wstack** is a Claude Code plugin that repeats myself so I don't have to.
 
-## 🛠️ Install
+## 🌱 Install
 
 You'll need [`gh`](https://cli.github.com), logged in with `gh auth login`, and `jq`.
 
@@ -23,17 +23,19 @@ In Claude Code, run:
 | `/wstack:humanize` | Rewrites whatever sounds like AI, without changing the meaning |
 | `/wstack:readme` | Writes or tidies a README in my usual format |
 
-## 🧪 Local Development
+## 🛠️ Local Setup
 
-Load the plugin from a clone, without installing it:
+#### 1. Clone the repository
 
 ```bash
 git clone https://github.com/wu-wilson/wstack.git
-claude --plugin-dir ./wstack
+cd wstack
 ```
 
-Check the plugin's files:
+#### 2. Load the plugin
 
 ```bash
-claude plugin validate ./wstack
+claude --plugin-dir .
 ```
+
+To check the plugin's files, run `claude plugin validate .`.

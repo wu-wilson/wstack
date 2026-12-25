@@ -48,7 +48,7 @@ server/src/
 cron/            scheduled jobs
 .railway/        railway.ts
 schema.sql       the whole database, safe to run again
-launch.sh        starts everything locally
+launch.sh        starts the app locally
 README.md        follows the wstack:readme skill
 CLAUDE.md        what Claude needs to know about the project
 ```

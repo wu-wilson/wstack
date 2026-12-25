@@ -37,4 +37,4 @@ If you couldn't check something, say so. Stop everything you started once you're
 
 ## Problems
 
-If something is wrong, don't approve it and don't fix it. Report the command you ran, what happened and what should have happened. Only report problems you can show, and leave out matters of taste. Breaking a principle, the design rules or the writing rules is always a problem, and so is weakening the repo's own checks.
+If something is wrong, don't approve it and don't fix it. Report the command you ran, what happened and what should have happened. Only report problems you can show, and leave out matters of taste. Breaking the principles or the skills listed with them is always a problem, and so is weakening the repo's own checks.
