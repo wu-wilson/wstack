@@ -25,6 +25,8 @@ If you're given a PR that's already open, check it out with `gh pr checkout <pr>
 
 When a reviewer finds a problem, fix it, try the change again and push to the same PR.
 
+When you're sent comments to cut, remove all of them and fix any code that was pointed out, then try the change again and push. Don't add comments like them in later commits.
+
 ## Update
 
 When you're asked to update, merge the latest default branch into yours. If there's a conflict, read the PR that caused it and keep the purpose of both changes. If they can't both be true, stop and explain what they disagree on. Otherwise, try the change again and push. Never force push.

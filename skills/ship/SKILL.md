@@ -30,7 +30,9 @@ Start one `wstack:builder` per PR and give it the goal, the one change it owns a
 
 ## Review
 
-When a PR is ready, start a new `wstack:reviewer` with its number and goal. If it finds a problem, send that to the same builder, then have a new reviewer check the fix.
+When a PR is ready, start a `wstack:comment-cutter` with its number and send what it finds to the PR's builder. You only need to do this once per PR.
+
+Then start a new `wstack:reviewer` with the PR's number and goal. If it finds a problem, send that to the same builder, then have a new reviewer check the fix.
 
 ## Merge
 
