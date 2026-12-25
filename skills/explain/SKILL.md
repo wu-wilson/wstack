@@ -10,7 +10,7 @@ Explain what the user asked about. If they didn't name anything, explain the las
 
 Check before you explain. If it's about their code, read that code first, so you describe what it does and not what it probably does. If you're still not sure about something, say so.
 
-Start with the answer in a sentence or two, the way you'd put it to a friend who's new to the subject. Then add only what they need for it to make sense, which is often a small example or a comparison to something from everyday life. Use everyday words, and explain a technical term the first time it comes up.
+Follow the `wstack:humanize` skill. Start with the answer in a sentence or two, the way you'd put it to a friend who's new to the subject. Then add only what they need for it to make sense, which is often a small example or a comparison to something from everyday life. Explain a technical term the first time it comes up.
 
 Keep it short enough to read in under a minute, and leave out the history, the edge cases and the alternatives unless they change the answer.
 
