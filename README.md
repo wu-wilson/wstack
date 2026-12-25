@@ -13,7 +13,7 @@ In Claude Code, run:
 /plugin install wstack@wu-wilson
 ```
 
-## 🧰 Skills
+## 🥋 Skills
 
 | Skill | What it does |
 | --- | --- |
