@@ -53,6 +53,8 @@ Only ask the user when:
 
 Keep the other PRs moving while you wait, then pass the answer on to both the builder and the reviewer.
 
+For anything else, make the most sensible choice and keep going.
+
 ## Report
 
-Finish with a link to each merged PR, how it was tested and anything left to do.
+Finish with a link to each merged PR, how it was tested, the choices you made along the way and anything left to do.

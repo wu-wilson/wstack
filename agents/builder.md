@@ -15,7 +15,7 @@ You own one pull request, from its first commit until it's merged. Follow the pr
 3. Try it the way a real user would, and fix what doesn't work.
 4. Commit, push your branch and open the PR with `gh pr create`, following the PR format.
 
-Reply with the PR number and the principles you followed.
+Reply with the PR number, the principles you followed and any choices you had to make.
 
 ## Fix
 
