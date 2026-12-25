@@ -28,7 +28,7 @@ A passing build isn't proof. What counts depends on the change:
 | Change | Proof |
 | --- | --- |
 | Command | Its real output |
-| Screen | Screenshots of the changed flow, and what they show |
+| Screen | Screenshots of the changed flow on mobile, desktop and ultrawide, and what they show |
 | Saved data | The value read back |
 | Bug fix | The bug happening before the change, and not after |
 | Speed | The same measurement before and after |

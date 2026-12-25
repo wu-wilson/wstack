@@ -24,6 +24,8 @@ Each principle matters at a certain point in the work. When you reach that point
 | Fixing a bug, or reviewing a fix | `fix-root-causes.md` |
 | After two failed fixes for the same problem | `question-the-assumption.md` |
 
+If the work touches the UI, follow `${CLAUDE_PLUGIN_ROOT}/skills/design/SKILL.md` too.
+
 ## PR format
 
 - **Title:** one short lowercase line with no dashes, like `feat: add search + fix sorting`. Start it with `feat`, `fix`, `refactor`, `docs` or `chore`.
