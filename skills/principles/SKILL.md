@@ -24,7 +24,7 @@ Each principle matters at a certain point in the work. When you reach that point
 | Fixing a bug, or reviewing a fix | `fix-root-causes.md` |
 | Trying a third fix for the same problem | `question-the-assumption.md` |
 
-If the work touches the UI, follow `${CLAUDE_PLUGIN_ROOT}/skills/design/SKILL.md` too.
+If the work touches the UI, follow `${CLAUDE_PLUGIN_ROOT}/skills/design/SKILL.md` too. For a README, follow `${CLAUDE_PLUGIN_ROOT}/skills/readme/SKILL.md`.
 
 ## PR format
 

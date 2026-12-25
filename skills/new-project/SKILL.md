@@ -49,6 +49,12 @@ cron/            scheduled jobs
 .railway/        railway.ts
 schema.sql       the whole database, safe to run again
 launch.sh        starts everything locally
+README.md        follows the wstack:readme skill
+CLAUDE.md        what Claude needs to know about the project
 ```
 
 Keep routes thin. A route checks its input, calls a service and sends back the result.
+
+## CLAUDE.md
+
+Use the headings What This Is, Architecture, Key Decisions and Do NOT. Only write down what's specific to the project, and add to it as decisions get made.

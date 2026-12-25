@@ -21,6 +21,7 @@ In Claude Code, run:
 | `/wstack:explain` | Explains anything in plain words, or step by step if you ask |
 | `/wstack:reflect` | Turns your corrections from a session into rules, once you approve them |
 | `/wstack:humanize` | Rewrites whatever sounds like AI, without changing the meaning |
+| `/wstack:readme` | Writes or tidies a README in my usual format |
 
 ## 🧪 Local Development
 
