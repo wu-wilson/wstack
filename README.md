@@ -43,6 +43,16 @@ Run it at the end of a session, and it turns your corrections into rules:
 
 You approve the wording before anything changes.
 
+## ✍️ Humanize
+
+Give it some writing, and it takes out whatever sounds like AI:
+
+```
+/wstack:humanize README.md
+```
+
+The meaning and the voice stay the same.
+
 ## 🧪 Local Development
 
 Load the plugin from a clone, without installing it:

@@ -43,4 +43,3 @@ Leave these out unless the user asks for them:
 - eyebrows, the small labels above headings
 - status dots and dot separators
 - scroll animations and hover lift on everything
-- marketing copy like seamless, effortless and elevate
