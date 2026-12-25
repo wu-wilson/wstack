@@ -1,0 +1,9 @@
+{
+  "name": "wstack",
+  "description": "A Claude Code plugin that repeats myself so I don't have to.",
+  "author": {
+    "name": "wu-wilson"
+  },
+  "homepage": "https://github.com/wu-wilson/wstack",
+  "repository": "https://github.com/wu-wilson/wstack"
+}

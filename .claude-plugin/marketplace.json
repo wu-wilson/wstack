@@ -1,0 +1,13 @@
+{
+  "name": "wu-wilson",
+  "description": "Claude Code plugins by wu-wilson.",
+  "owner": {
+    "name": "wu-wilson"
+  },
+  "plugins": [
+    {
+      "name": "wstack",
+      "source": "./"
+    }
+  ]
+}
