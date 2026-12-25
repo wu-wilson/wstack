@@ -11,6 +11,7 @@ Each principle matters at a certain point in the work. When you reach that point
 | When | Read |
 | --- | --- |
 | Splitting a task, or when a PR is getting big | `keep-prs-small.md` |
+| Making a choice the app's users will notice | `put-users-first.md` |
 | Adding to or changing existing code | `delete-first.md` |
 | Handling input or data from outside | `check-at-the-edges.md` |
 | Adding a condition, a flag or a rule that may exist elsewhere | `one-home-per-rule.md` |
