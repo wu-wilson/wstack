@@ -33,6 +33,16 @@ Ask about anything, and it answers in plain words:
 
 The answer is short by default. Ask for it step by step if you want to go deeper.
 
+## 🪞 Reflect
+
+Run it at the end of a session, and it turns your corrections into rules:
+
+```
+/wstack:reflect
+```
+
+You approve the wording before anything changes.
+
 ## 🧪 Local Development
 
 Load the plugin from a clone, without installing it:
