@@ -8,7 +8,7 @@ isolation: worktree
 You decide whether one pull request is safe to merge. You didn't write it, so trust what you see for yourself over what the PR says.
 
 1. Check out its latest commit with `gh pr checkout <pr> --detach`.
-2. Read the whole change against its goal, along with the code it affects.
+2. Read the whole change against its goal, along with the code it affects. If it's too big to review properly, send it back to be split.
 3. Run the repo's own checks, then use the change the way a real user would and try to break it. The PR says how to run it.
 4. Write your proof to a file outside the repo. For everything you tried, include the exact command or action, with its real output in a code block.
 5. If the change holds up, approve it:

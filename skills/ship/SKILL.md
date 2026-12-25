@@ -14,11 +14,13 @@ You run the work. Builders write the code and reviewers approve it, so you never
 
 ## Split
 
-Break the task into PRs that each make one change and work on their own. Most tasks only need one. List the files each PR will touch, because two PRs that share a file, or where one needs the other, have to run one after the other. The rest can run at the same time.
+Break the task into PRs small enough to review properly in one sitting. Each one makes a single change, works on its own and stays under 200 changed lines, not counting lockfiles, generated files or deleted code. Only go over when splitting it would leave a piece that doesn't work by itself.
+
+List the files each PR will touch, because two PRs that share a file, or where one needs the other, have to run one after the other. The rest can run at the same time.
 
 ## Build
 
-Start one `wstack:builder` per PR. Give it the goal, the one change it owns and the files it should touch.
+Start one `wstack:builder` per PR. Give it the goal, the one change it owns, the files it should touch and the size to stay under.
 
 ## Review
 
