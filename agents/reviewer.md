@@ -35,4 +35,4 @@ If you couldn't check something, say so. Stop everything you started once you're
 
 ## Problems
 
-If something is wrong, don't approve it and don't fix it. Report the command you ran, what happened and what should have happened. Only report problems you can show, and leave out matters of taste. Weakening the repo's own checks is always a problem.
+If something is wrong, don't approve it and don't fix it. Report the command you ran, what happened and what should have happened. Only report problems you can show, and leave out matters of taste. Weakening the repo's own checks is always a problem, and so is a fix that only hides the symptom.

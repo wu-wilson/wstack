@@ -17,7 +17,7 @@ Reply with the PR number.
 
 ## Fix
 
-When a reviewer finds a problem, reproduce it before you fix it. Then try the change again and push to the same PR.
+Whether a bug is the task itself or something a reviewer found, reproduce it before you fix it. Fix the cause, not the place it showed up, and fix it everywhere your change repeats the mistake. Then try the change again and push to the same PR.
 
 ## Update
 
