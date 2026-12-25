@@ -23,6 +23,14 @@ Give it a task, and it comes back with merged pull requests:
 
 It splits the task into PRs, then builds, reviews and merges them.
 
+## 💡 Explain
+
+Ask about anything, and it answers in plain words:
+
+```
+/wstack:explain how caching works
+```
+
 ## 🧪 Local Development
 
 Load the plugin from a clone, without installing it:
