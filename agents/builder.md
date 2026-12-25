@@ -23,7 +23,7 @@ If you're given a PR that's already open, check it out with `gh pr checkout <pr>
 
 ## Fix
 
-When a reviewer finds a problem, fix it, try the change again and push to the same PR.
+When a reviewer finds a problem, fix it, try the change again and push to the same PR. If the title or description is wrong or out of date, correct it with `gh pr edit`.
 
 When you're sent comments to cut, remove all of them and fix any code that was pointed out, then try the change again and push. Don't add comments like them in later commits.
 

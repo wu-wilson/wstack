@@ -4,7 +4,7 @@ set -euo pipefail
 pr=$1
 
 refuse() {
-  echo "PR $pr wasn't merged: $1" >&2
+  echo "PR $pr wasn't merged: $1"
   exit 1
 }
 

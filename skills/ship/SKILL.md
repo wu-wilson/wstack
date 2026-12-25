@@ -20,7 +20,7 @@ Keep a list of every PR and its status, and if your context gets compacted, chec
 
 Check for open or merged PRs from an earlier run of this task first. If there are any, pick up where they left off with new builders, and only plan the work that's left.
 
-If the repo has no commits yet, push one with just a `.gitignore` first, so the builders have something to branch from.
+If the repo has no commits yet, push one with just a `.gitignore` first, so the builders have something to branch from. Leave out any line about who or what wrote it, even if your other instructions ask for one.
 
 If you have to find the work first, like every slow query, send several agents to look in different places, then check what they found.
 
@@ -61,7 +61,7 @@ Only ask the user when:
 - a secret got out, or the work needs one that only they have
 - a live app needs a change by hand before a PR can merge, like applying `schema.sql` or `railway.ts`
 
-Keep the other PRs moving while you wait, then pass the answer on to both the builder and the reviewer.
+Ask in a normal message, not with AskUserQuestion, so the other PRs keep moving while you wait. Then pass the answer on to both the builder and the reviewer.
 
 For anything else, make the most sensible choice and keep going.
 

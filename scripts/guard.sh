@@ -14,7 +14,7 @@ cwd=$(field .cwd) || block "wstack needs jq to check this command."
 command=$(field .tool_input.command)
 agent=$(field .agent_type)
 
-[[ $agent == wstack:* ]] || grep -qs '<command-name>/wstack:ship' "$(field .transcript_path)" || exit 0
+[[ $agent == wstack:* ]] || grep -Eqs '": ?"<command-(message|name)>/?wstack:ship<' "$(field .transcript_path)" || exit 0
 
 runs() {
   [[ $command =~ $1 ]]
