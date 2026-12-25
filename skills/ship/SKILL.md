@@ -56,7 +56,7 @@ Only ask the user when:
 - a PR has failed review four times
 - the cause of a bug is out of reach, like one inside a library
 - something can't be undone, like deleting data or messaging real people
-- a PR changes something the user applies to a live app by hand, like `schema.sql` or `railway.ts`
+- a live app needs a change by hand before a PR can merge, like applying `schema.sql` or `railway.ts`
 
 Keep the other PRs moving while you wait, then pass the answer on to both the builder and the reviewer.
 

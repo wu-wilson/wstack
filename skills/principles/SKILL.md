@@ -35,4 +35,4 @@ Some work also has a skill to follow, in `${CLAUDE_PLUGIN_ROOT}/skills/`:
 ## PR format
 
 - **Title:** one short lowercase line with no dashes, like `feat: add search + fix sorting`. Start it with `feat`, `fix`, `refactor`, `docs` or `chore`.
-- **Description:** three sections called Motivation, Changes and Testing, with a sentence or two in each. Testing covers how to try the change. Say only what a reviewer needs to know, and leave out anything they can see in the code. Don't add a line about who or what wrote it.
+- **Description:** three sections called Motivation, Changes and Testing, with a sentence or two in each. Testing covers how to try the change. Say only what a reviewer needs to know, and leave out anything they can see in the code. Don't add a line about who or what wrote it, here or in your commits.

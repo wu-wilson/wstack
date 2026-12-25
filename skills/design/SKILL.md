@@ -10,7 +10,7 @@ Keep the UI clean and calm, with a clear visual hierarchy and nothing that's pur
 
 ## Responsive layout
 
-Check every screen you change at all three viewports, in both Chromium and WebKit, because Safari can behave differently.
+Check every screen you change at all three viewports, in both Chromium and WebKit, the engine Safari uses.
 
 - **Mobile (390px):** no horizontal overflow, touch targets of at least 44px, and nothing that depends on hover.
 - **Desktop (1440px):** a layout that uses the extra width, not a stretched mobile one.
