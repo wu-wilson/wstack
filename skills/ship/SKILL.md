@@ -22,6 +22,8 @@ If you have to find the work first, like every slow query, send several agents t
 
 Read `keep-prs-small.md` and `start-with-the-data.md` in `${CLAUDE_PLUGIN_ROOT}/principles/`, then break the task into PRs that follow them.
 
+If this is a new project, follow `${CLAUDE_PLUGIN_ROOT}/skills/new-project/SKILL.md` too, and tell the builders to do the same.
+
 List the files each PR will touch, so you can tell which ones can run at the same time. If two PRs share a file, or one depends on the other, run them one after the other.
 
 ## Build
