@@ -13,45 +13,14 @@ In Claude Code, run:
 /plugin install wstack@wu-wilson
 ```
 
-## 🚢 Ship
+## 🧰 Skills
 
-Give it a task, and it comes back with merged pull requests:
-
-```
-/wstack:ship add dark mode
-```
-
-It splits the task into PRs, then builds, reviews and merges them.
-
-## 💡 Explain
-
-Ask about anything, and it answers in plain words:
-
-```
-/wstack:explain how caching works
-```
-
-The answer is short by default. Ask for it step by step if you want to go deeper.
-
-## 🪞 Reflect
-
-Run it at the end of a session, and it turns your corrections into rules:
-
-```
-/wstack:reflect
-```
-
-You approve the wording before anything changes.
-
-## ✍️ Humanize
-
-Give it some writing, and it takes out whatever sounds like AI:
-
-```
-/wstack:humanize README.md
-```
-
-The meaning and the voice stay the same.
+| Skill | What it does |
+| --- | --- |
+| `/wstack:ship` | Splits a task into PRs, then builds, reviews and merges them |
+| `/wstack:explain` | Explains anything in plain words, or step by step if you ask |
+| `/wstack:reflect` | Turns your corrections from a session into rules, once you approve them |
+| `/wstack:humanize` | Rewrites whatever sounds like AI, without changing the meaning |
 
 ## 🧪 Local Development
 
