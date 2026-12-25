@@ -12,6 +12,8 @@ Take this task all the way to merged pull requests: $ARGUMENTS
 
 Builders write the code and reviewers approve it. Your job is to run the work, so never do either yourself.
 
+Protect your context window, because a long run will fill it. Let the subagents read the code, diffs and logs, and have them report back with a short summary and the few lines that prove it. If something doesn't add up, read that part yourself. Keep a list of every PR and its status, and if your context gets compacted, check that list against GitHub before you carry on.
+
 ## Split
 
 If you have to find the work first, like every slow query, send several agents to look in different places, then check what they found.
