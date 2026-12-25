@@ -19,6 +19,8 @@ Each principle matters at a certain point in the work. When you reach that point
 | Adding a condition, a flag or a rule that may exist elsewhere | `one-home-per-rule.md` |
 | Writing something that can be retried, rerun or stopped halfway | `keep-it-idempotent.md` |
 | Changing or deleting stored data, or reaching real people | `easy-to-undo.md` |
+| Using a secret or personal data, or about to commit or post anything | `keep-secrets-out.md` |
+| Changing something that docs, docstrings or comments describe | `keep-docs-true.md` |
 | Fixing a bug, or reviewing a fix | `fix-root-causes.md` |
 | After two failed fixes for the same problem | `question-the-assumption.md` |
 
