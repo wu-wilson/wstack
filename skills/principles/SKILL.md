@@ -10,5 +10,7 @@ Each principle applies at a certain point in the work. When you get to one, read
 
 | When | Read |
 | --- | --- |
-| Splitting a task, or a PR is getting big | `keep-prs-small.md` |
-| Fixing a bug, or reviewing a fix | `fix-root-causes.md` |
+| Splitting a task, or when a PR is getting big | `keep-prs-small.md` |
+| Adding to or changing existing code | `delete-first.md` |
+| Fixing a bug, or reviewing a fix | `fix-the-cause.md` |
+| Two fixes for the same problem have failed | `question-the-assumption.md` |

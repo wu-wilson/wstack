@@ -38,7 +38,7 @@ The script refuses if a PR isn't ready and tells you why. Every merge leaves the
 
 ## When to stop
 
-Only stop to ask the user when two changes can't both be true, or when a PR has failed review three times. Keep the other PRs moving while you wait.
+Only stop to ask the user when two changes can't both be true, or when a PR has failed review four times. Keep the other PRs moving while you wait.
 
 ## Report
 
