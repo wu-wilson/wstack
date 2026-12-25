@@ -34,7 +34,7 @@ Start one `wstack:builder` per PR and give it the goal, the one change it owns a
 
 When a PR is ready, start a `wstack:comment-cutter` with its number and send what it finds to the PR's builder. You only need to do this once per PR.
 
-Then start a new `wstack:reviewer` with the PR's number and goal. If it finds a problem, send that to the same builder, then have a new reviewer check the fix.
+Once any cuts are pushed, start a new `wstack:reviewer` with the PR's number and goal. If it finds a problem, send that to the same builder, then have a new reviewer check the fix.
 
 ## Merge
 
@@ -46,7 +46,7 @@ Merge approved PRs one at a time:
 
 If the script refuses, it tells you why. Each merge leaves the other PRs behind the default branch, so before you merge the next one, have its builder update it and get it reviewed again. The rest can wait until their turn.
 
-## When to stop
+## When to ask
 
 Only ask the user when:
 

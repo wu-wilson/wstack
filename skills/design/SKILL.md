@@ -6,7 +6,7 @@ user-invocable: false
 
 # Design
 
-Keep the UI clean and calm, with a clear visual hierarchy and nothing that's purely decorative. If the project has its own design system, that comes first.
+Keep the UI clean and calm, with a clear visual hierarchy and nothing that's purely decorative. Get the spacing, alignment and transitions right. If the project has its own design system, that comes first.
 
 ## Responsive layout
 

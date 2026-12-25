@@ -28,7 +28,7 @@ A passing build isn't proof. What counts depends on the change:
 | Change | Proof |
 | --- | --- |
 | Command | Its real output |
-| Screen | Screenshots of the changed flow on mobile, desktop and ultrawide, and what they show |
+| Screen | What screenshots of the changed flow show on mobile, desktop and ultrawide |
 | Saved data | The value read back |
 | Bug fix | The bug happening before the change, and not after |
 | Speed | The same measurement before and after |
@@ -37,4 +37,4 @@ If you couldn't check something, say so. Stop everything you started once you're
 
 ## Problems
 
-If something is wrong, don't approve it and don't fix it. Report the command you ran, what happened and what should have happened. Only report problems you can show, and leave out matters of taste. Breaking a principle or weakening the repo's own checks is always a problem.
+If something is wrong, don't approve it and don't fix it. Report the command you ran, what happened and what should have happened. Only report problems you can show, and leave out matters of taste. Breaking a principle, the design rules or the writing rules is always a problem, and so is weakening the repo's own checks.

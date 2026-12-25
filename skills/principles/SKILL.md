@@ -10,7 +10,7 @@ Each principle matters at a certain point in the work. When you reach that point
 
 | When | Read |
 | --- | --- |
-| Splitting a task, or when a PR is getting big | `keep-prs-small.md` |
+| Splitting a task, or working on a PR that's getting big | `keep-prs-small.md` |
 | Building something new, or adding a new kind of data | `start-with-the-data.md` |
 | Making a choice users will notice | `put-users-first.md` |
 | Adding to or changing existing code | `delete-first.md` |
@@ -19,10 +19,10 @@ Each principle matters at a certain point in the work. When you reach that point
 | Adding a condition, a flag or a rule that may exist elsewhere | `one-home-per-rule.md` |
 | Writing something that can be retried, rerun or stopped halfway | `keep-it-idempotent.md` |
 | Changing or deleting stored data, or reaching real people | `easy-to-undo.md` |
-| Using a secret or personal data, or about to commit or post anything | `keep-secrets-out.md` |
+| Using a secret or personal data, or committing or posting anything | `keep-secrets-out.md` |
 | Changing something that docs, docstrings or comments describe | `keep-docs-true.md` |
 | Fixing a bug, or reviewing a fix | `fix-root-causes.md` |
-| After two failed fixes for the same problem | `question-the-assumption.md` |
+| Trying a third fix for the same problem | `question-the-assumption.md` |
 
 If the work touches the UI, follow `${CLAUDE_PLUGIN_ROOT}/skills/design/SKILL.md` too.
 
