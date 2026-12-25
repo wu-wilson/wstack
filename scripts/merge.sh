@@ -29,6 +29,7 @@ git merge-base --is-ancestor "origin/$default" "$commit" || refuse "it's missing
 
 approval=$(gh api "repos/{owner}/{repo}/commits/$commit/status" --jq '.statuses[] | select(.context == "wstack/review").state')
 [ "$approval" = success ] || refuse "no reviewer has approved its latest commit."
+gh pr checks "$pr" >/dev/null || refuse "its GitHub checks haven't passed."
 
 gh pr merge "$pr" --squash --match-head-commit "$commit" --subject "$title (#$pr)" --body ""
 [ "$(pr_field state)" = MERGED ] || refuse "GitHub didn't confirm the merge."

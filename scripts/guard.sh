@@ -14,8 +14,7 @@ cwd=$(field .cwd) || block "wstack needs jq to check this command."
 command=$(field .tool_input.command)
 agent=$(field .agent_type)
 
-repo=$(git -C "$cwd" rev-parse --show-toplevel 2>/dev/null)
-[ -d "$repo/.wstack" ] || exit 0
+[[ $agent == wstack:* ]] || grep -qs '<command-name>/wstack:ship' "$(field .transcript_path)" || exit 0
 
 runs() {
   [[ $command =~ $1 ]]
@@ -27,7 +26,7 @@ pushes='git [^;&|]*push'
 protected='(master|main)'
 
 if runs "$merges"; then
-  block "PRs in this repo are only merged with wstack's merge.sh."
+  block "PRs are only merged with wstack's merge.sh."
 fi
 
 if runs "$approves" && [ "$agent" != wstack:reviewer ]; then

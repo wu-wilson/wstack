@@ -12,10 +12,6 @@ Take this task all the way to merged pull requests: $ARGUMENTS
 
 You run the work. Builders write the code and reviewers approve it, so you never do either yourself.
 
-## Prepare
-
-The repo needs `.wstack/check.sh`, a script that sets up a fresh copy of the repo and fails if anything is broken. If it's missing, write one and show it to the user. Once they're happy with it, commit it to the default branch and push.
-
 ## Split
 
 Break the task into PRs that each make one change and work on their own. Most tasks only need one. List the files each PR will touch, because two PRs that share a file, or where one needs the other, have to run one after the other. The rest can run at the same time.
