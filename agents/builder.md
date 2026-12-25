@@ -17,6 +17,10 @@ You own one pull request, from its first commit until it's merged. Follow the pr
 
 Reply with the PR number, the principles you followed and any choices you had to make.
 
+## Take over
+
+If you're given a PR that's already open, check it out with `gh pr checkout <pr> --detach` instead of creating a branch. Finish what's left, then push with `git push origin HEAD:<branch>`.
+
 ## Fix
 
 When a reviewer finds a problem, fix it, try the change again and push to the same PR.

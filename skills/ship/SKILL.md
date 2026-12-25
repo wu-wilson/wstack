@@ -20,7 +20,7 @@ Check for open or merged PRs from an earlier run of this task first. If there ar
 
 If you have to find the work first, like every slow query, send several agents to look in different places, then check what they found.
 
-Read `${CLAUDE_PLUGIN_ROOT}/principles/keep-prs-small.md`, then break the task into PRs that follow it.
+Read `keep-prs-small.md` and `start-with-the-data.md` in `${CLAUDE_PLUGIN_ROOT}/principles/`, then break the task into PRs that follow them.
 
 List the files each PR will touch, so you can tell which ones can run at the same time. If two PRs share a file, or one depends on the other, run them one after the other.
 
