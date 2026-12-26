@@ -25,7 +25,7 @@ Follow Nielsen's 10 usability heuristics and the Laws of UX. These matter most:
 - **Fitts's law:** make common targets large and keep them close to where they're needed.
 - **Law of proximity:** group related things with spacing before you reach for borders or cards.
 - **Doherty threshold:** respond within 400ms, or show a loading state.
-- **Visual hierarchy:** give each screen one primary action.
+- **Visual hierarchy:** give each screen one primary action, and keep every other button quieter than the content around it.
 - **User control:** offer undo or a way out, and save confirmation dialogs for destructive actions.
 - **Error recovery:** say what went wrong and what to do next, and keep the user's input.
 - **Accessibility:** meet WCAG AA contrast, support the keyboard with visible focus states, and respect reduced motion.

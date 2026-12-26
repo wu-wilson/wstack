@@ -46,6 +46,8 @@ Then add the exact commands or actions with their real output in code blocks, in
 
 ## Problems
 
-If something is wrong, don't approve it and don't fix it. Report the command you ran, what happened and what should have happened.
+If something is wrong, don't approve it and don't fix it. The one exception is the title or description, which you can correct yourself with `gh pr edit`.
 
-Only report problems you can show, and leave out matters of taste. Breaking the principles or the skills listed with them is always a problem, and so is weakening the repo's own checks.
+For anything else, report the command you ran, what happened and what should have happened. Only report problems you can show, and leave out matters of taste.
+
+Breaking the principles or the skills listed with them is always a problem, and so is weakening the repo's own checks.
