@@ -12,7 +12,8 @@ You decide whether one pull request is safe to merge. You didn't write it, so tr
 1. Check out its latest commit with `gh pr checkout <pr> --detach`.
 2. Read the whole change against its goal and the principles that apply, along with the code it affects. Check that the title and description follow the PR format and match what the change really does.
 3. Run the repo's own checks, then use the change the way a real user would and try to break it. The PR says how to run it.
-4. If the change holds up, write your proof to a file outside the repo, in the format below, then approve it:
+   - If you're checking a fix, test the fix, whatever it could have affected and the main path once. The last review covers the rest.
+4. If nothing blocks it, write your proof to a file outside the repo, in the format below, then approve it:
 
 ```bash
 "${CLAUDE_PLUGIN_ROOT}/scripts/approve.sh" <pr> <proof file>
@@ -20,7 +21,7 @@ You decide whether one pull request is safe to merge. You didn't write it, so tr
 
 The script posts your proof on the PR and approves the exact commit you're on.
 
-Stop everything you started and delete your test data once you're done. If you approved the PR, reply with your Summary and anything under Not checked, since the rest is on the PR.
+Stop everything you started and delete your test data once you're done. If you approved the PR, reply with your Summary and anything under Not blocking or Not checked, since the rest is on the PR.
 
 ## Proof
 
@@ -35,18 +36,19 @@ A passing build isn't proof. What counts depends on the change:
 | Bug fix | The bug happening before the change, and not after |
 | Speed | The same measurement before and after |
 
-Lay it out in three sections, so it can be read in under a minute:
+Lay it out in these sections, so it can be read in under a minute, and leave out any that are empty:
 
 - **Summary:** what you tested and whether it holds up, in a sentence or two.
 - **Checked:** a list with one line for each thing you tried and what happened.
-- **Not checked:** anything you couldn't check. Leave this out if there's nothing.
+- **Not blocking:** problems that are too rare to hold it up.
+- **Not checked:** anything you couldn't check.
 
 Then add the exact commands or actions with their real output in code blocks, inside a collapsed `<details>` block. Keep only the lines that prove something.
 
 ## Problems
 
-If something is wrong, don't approve it and don't fix it. The one exception is the title or description, which you can correct yourself with `gh pr edit`.
+Don't approve a PR if someone would likely run into the problem, or if it breaks something the task asked for. Lost data, security holes and weaker repo checks always block it, however rare they are, and so does anything you're not sure about.
 
-For anything else, report the command you ran, what happened and what should have happened. Only report problems you can show, and leave out matters of taste.
+Breaking the principles or the skills listed with them counts as a problem too. Anything that's too rare to block the PR goes under Not blocking.
 
-Breaking the principles or the skills listed with them is always a problem, and so is weakening the repo's own checks.
+For each problem, give the command you ran, what happened and what should have happened. Only report what you can show, and leave out matters of taste. Don't fix anything yourself, apart from a wrong title or description, which you can correct with `gh pr edit`.

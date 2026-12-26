@@ -42,7 +42,7 @@ Give a group's builder one PR at a time. Once one is open, have it start the nex
 
 Once a PR is open, start a `wstack:comment-cutter` with its number and send what it finds to the PR's builder. You only need to do this once per PR.
 
-Once any cuts are pushed and the PR is next to merge, start a new `wstack:reviewer` with the PR's number and goal. If it finds a problem, send that to the same builder, then have a new reviewer check the fix.
+Once any cuts are pushed and the PR is next to merge, start a new `wstack:reviewer` with the PR's number and goal. If it finds a problem, send that to the same builder, then have a new reviewer check the fix. Tell it what the last review found and what it already covered.
 
 ## Merge
 
@@ -73,4 +73,4 @@ For anything else, make the most sensible choice and keep going.
 
 Once everything has merged, pull the default branch in the user's own copy of the repo, if it's on that branch with no changes of its own. Then remove the worktrees and local branches made for this task, including any from an earlier run, and nothing else.
 
-End with a report that links to each merged PR and covers how it was tested, the choices you made along the way and anything left to do.
+End with a report that links to each merged PR and covers how it was tested, the choices you made along the way, the problems that didn't block a merge and anything left to do.
