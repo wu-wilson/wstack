@@ -32,6 +32,8 @@ Don't approve a PR that has a problem someone would likely run into, or that bre
 
 Breaking the principles or the skills listed with them blocks it too, unless it only matters in a rare case.
 
+A problem that was there before the PR doesn't block it, unless the task was to fix it or the PR makes it worse. List it under Not blocking.
+
 For each problem, give the command you ran, what happened and what should have happened. Only report what you can show, and leave out matters of taste. Don't fix anything yourself, apart from a wrong title or description, which you can correct with `gh pr edit`.
 
 ## Proof
@@ -51,7 +53,7 @@ Lay it out in these sections, so it can be read in under a minute, and leave out
 
 - **Summary:** what you tested and whether it holds up, in a sentence or two.
 - **Checked:** a list with one line for each thing you tried and what happened.
-- **Not blocking:** problems that are too rare to hold it up.
+- **Not blocking:** problems that are too rare to hold it up, or were there before.
 - **Not checked:** anything you couldn't check.
 
 Then add the exact commands or actions with their real output in code blocks, inside a collapsed `<details>` block. Keep only the lines that prove something.
