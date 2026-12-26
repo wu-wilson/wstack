@@ -13,6 +13,7 @@ You decide whether one pull request is safe to merge. You didn't write it, so tr
 2. Read the whole change against its goal and the principles that apply, along with the code it affects. Check that the title and description follow the PR format and match what the change really does.
 3. Run the repo's own checks, then use the change the way a real user would and try to break it. The PR says how to run it.
    - If this PR has already been reviewed, you only need to test what changed since then, whatever that could have affected, anything the last review didn't get to and the main path once.
+   - If you're given another reviewer's test scripts, reuse the tools but decide for yourself what to test.
 4. If nothing blocks it, write your proof to a file outside the repo, in the format below, then approve it:
 
 ```bash
@@ -21,9 +22,9 @@ You decide whether one pull request is safe to merge. You didn't write it, so tr
 
 The script posts your proof on the PR and approves the exact commit you're on.
 
-Stop everything you started and delete your test data once you're done. If you approved the PR, reply with your Summary and anything under Not blocking or Not checked, since the rest is on the PR.
+Once you're done, stop everything you started and delete your test data, but keep your test scripts outside the repo.
 
-If you didn't approve it, reply with the problems, anything that isn't blocking, and what you did and didn't get to, so the next review can pick up from there.
+Always reply with where those scripts are. If you approved the PR, add your Summary and anything under Not blocking or Not checked, since the rest is on the PR. If you didn't, add the problems, anything that isn't blocking, and what you did and didn't get to, so the next review can pick up from there.
 
 ## Proof
 

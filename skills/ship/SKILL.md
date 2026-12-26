@@ -30,19 +30,21 @@ Read `keep-prs-small.md`, `start-with-the-data.md` and `keep-secrets-out.md` in 
 
 Only plan what the task asks for. Start with what it can't do without, hardest part first, and leave polish for last. If something else seems worth doing, put it in the report, unless the task doesn't work without it.
 
-List the files each PR will touch, so you can tell which ones can run at the same time. If two PRs share a file, or one depends on the other, give both to the same builder.
+List the files each PR will touch, so you can tell which ones can run at the same time. If two PRs share a file, or one depends on the other, they have to merge in order.
 
 ## Build
 
-Start a `wstack:builder` for each PR, or for each group that has to go in order, and give it the goal, the change it owns and the files it should touch. Give every agent, reviewers included, its own ports and a test database if the app needs one, because several may run it at once. If a builder tells you its change is too big, split it into more PRs.
+Start a new `wstack:builder` for each PR, and give it the goal, the change it owns and the files it should touch. Give every agent, reviewers included, its own ports and a test database if the app needs one, because several may run it at once. If a builder tells you its change is too big, split it into more PRs.
 
-Give a group's builder one PR at a time. Once one is open, have it start the next, but never let it get more than one ahead. Tell it to carry on after each fix or update, and tell it when a PR merges so it can open the next.
+If a PR has to wait for another, start its builder as soon as that one is open, and say which PR it builds on. Tell the waiting builder whenever that PR changes, and again once it merges so it can open its own.
 
 ## Review
 
 Once a PR is open, start a `wstack:comment-cutter` with its number and send what it finds to the PR's builder. You only need to do this once per PR.
 
 Once any cuts are pushed and the PR is next to merge, start a new `wstack:reviewer` with the PR's number and goal. If it finds a problem that blocks the PR, send that to the same builder, then have a new reviewer check the fix. Tell it what the last review found and what it already covered.
+
+Pass each reviewer's test scripts on to the next one, whichever PR it's for, so nobody has to build the same tools again.
 
 ## Merge
 
