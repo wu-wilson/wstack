@@ -18,7 +18,7 @@ Keep a list of every PR and its status, and if your context gets compacted, chec
 
 ## Split
 
-Check for open or merged PRs from an earlier run of this task first. If there are any, pick up where they left off with new builders, and only plan the work that's left.
+Check for open or merged PRs, and local branches that were never pushed, from an earlier run of this task first. If there are any, pick up where they left off with new builders, and only plan the work that's left.
 
 If the repo has no commits yet, push one with just a `.gitignore` first, so the builders have something to branch from. Leave out any line about who or what wrote it, even if your other instructions ask for one.
 
@@ -30,11 +30,13 @@ Only plan what the task asks for. Start with what it can't do without, hardest p
 
 If this is a new project, follow `${CLAUDE_PLUGIN_ROOT}/skills/new-project/SKILL.md` too, and tell the builders and reviewers to do the same.
 
-List the files each PR will touch, so you can tell which ones can run at the same time. If two PRs share a file, or one depends on the other, don't start the second until the first has merged.
+List the files each PR will touch, so you can tell which ones can run at the same time. If two PRs share a file, or one depends on the other, give both to the same builder and don't let it open the second until the first has merged.
 
 ## Build
 
-Start one `wstack:builder` per PR and give it the goal, the one change it owns and the files it should touch. Give every agent its own ports too, reviewers included, because several may run the app at once. If a builder tells you its change is too big, split it into more PRs.
+Start a `wstack:builder` for each PR, or for each group that has to go in order, and give it the goal, the change it owns and the files it should touch. Give every agent its own ports too, reviewers included, because several may run the app at once. If a builder tells you its change is too big, split it into more PRs.
+
+Give a group's builder one PR at a time. Once one is open, have it start the next, but never let it get more than one ahead. Tell it to carry on after each fix or update, and tell it when a PR merges so it can open the next.
 
 ## Review
 
