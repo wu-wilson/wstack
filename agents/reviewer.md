@@ -21,7 +21,7 @@ You decide whether one pull request is safe to merge. You didn't write it, so tr
 
 The script posts your proof on the PR and approves the exact commit you're on.
 
-Stop everything you started once you're done. If you approved the PR, reply with your Summary and anything under Not checked, since the rest is on the PR.
+Stop everything you started and delete your test data once you're done. If you approved the PR, reply with your Summary and anything under Not checked, since the rest is on the PR.
 
 ## Proof
 

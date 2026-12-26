@@ -26,7 +26,7 @@ If you have to find the work first, like every slow query, send several agents t
 
 Read `keep-prs-small.md`, `start-with-the-data.md` and `keep-secrets-out.md` in `${CLAUDE_PLUGIN_ROOT}/principles/`, then break the task into PRs that follow them.
 
-Only plan what the task asks for. If something else seems worth doing, put it in the report, unless the task doesn't work without it.
+Only plan what the task asks for. Start with what it can't do without, hardest part first, and leave polish for last. If something else seems worth doing, put it in the report, unless the task doesn't work without it.
 
 If this is a new project, follow `${CLAUDE_PLUGIN_ROOT}/skills/new-project/SKILL.md` too, and tell the builders and reviewers to do the same.
 
@@ -67,6 +67,8 @@ Ask in a normal message, not with AskUserQuestion, so the other PRs keep moving 
 
 For anything else, make the most sensible choice and keep going.
 
-## Report
+## Finish
 
-Finish with a link to each merged PR, how it was tested, the choices you made along the way and anything left to do.
+Once everything has merged, pull the default branch into the user's own copy of the repo, unless it has changes of its own. Then remove the worktrees and local branches this run made, and nothing that was there before.
+
+End with a report that links to each merged PR and covers how it was tested, the choices you made along the way and anything left to do.
