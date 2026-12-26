@@ -12,7 +12,7 @@ You decide whether one pull request is safe to merge. You didn't write it, so tr
 1. Check out its latest commit with `gh pr checkout <pr> --detach`.
 2. Read the whole change against its goal and the principles that apply, along with the code it affects. Check that the title and description follow the PR format and match what the change really does.
 3. Run the repo's own checks, then use the change the way a real user would and try to break it. The PR says how to run it.
-   - If you're checking a fix, test the fix, whatever it could have affected and the main path once. The last review covers the rest.
+   - If this PR has already been reviewed, you only need to test what changed since then, whatever that could have affected, anything the last review didn't get to and the main path once.
 4. If nothing blocks it, write your proof to a file outside the repo, in the format below, then approve it:
 
 ```bash
@@ -22,6 +22,8 @@ You decide whether one pull request is safe to merge. You didn't write it, so tr
 The script posts your proof on the PR and approves the exact commit you're on.
 
 Stop everything you started and delete your test data once you're done. If you approved the PR, reply with your Summary and anything under Not blocking or Not checked, since the rest is on the PR.
+
+If you didn't approve it, reply with the problems, anything that isn't blocking, and what you did and didn't get to, so the next review can pick up from there.
 
 ## Proof
 
@@ -47,8 +49,8 @@ Then add the exact commands or actions with their real output in code blocks, in
 
 ## Problems
 
-Don't approve a PR if someone would likely run into the problem, or if it breaks something the task asked for. Lost data, security holes and weaker repo checks always block it, however rare they are, and so does anything you're not sure about.
+Don't approve a PR that has a problem someone would likely run into, or that breaks something the task asked for. Lost data, security holes and weaker repo checks always block it, however rare they are, and so does any problem when you can't tell how likely it is.
 
-Breaking the principles or the skills listed with them counts as a problem too. Anything that's too rare to block the PR goes under Not blocking.
+Breaking the principles or the skills listed with them blocks it too, unless it only matters in a rare case. Rare problems go under Not blocking.
 
 For each problem, give the command you ran, what happened and what should have happened. Only report what you can show, and leave out matters of taste. Don't fix anything yourself, apart from a wrong title or description, which you can correct with `gh pr edit`.

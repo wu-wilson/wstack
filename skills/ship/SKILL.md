@@ -42,7 +42,7 @@ Give a group's builder one PR at a time. Once one is open, have it start the nex
 
 Once a PR is open, start a `wstack:comment-cutter` with its number and send what it finds to the PR's builder. You only need to do this once per PR.
 
-Once any cuts are pushed and the PR is next to merge, start a new `wstack:reviewer` with the PR's number and goal. If it finds a problem, send that to the same builder, then have a new reviewer check the fix. Tell it what the last review found and what it already covered.
+Once any cuts are pushed and the PR is next to merge, start a new `wstack:reviewer` with the PR's number and goal. If it finds a problem that blocks the PR, send that to the same builder, then have a new reviewer check the fix. Tell it what the last review found and what it already covered.
 
 ## Merge
 
