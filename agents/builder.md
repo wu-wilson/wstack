@@ -15,7 +15,13 @@ You own one pull request, from its first commit until it's merged. Follow the pr
 3. Run the repo's own checks and try the change the way a real user would. Fix what doesn't work, then stop everything you started.
 4. Commit, push your branch and open the PR with `gh pr create`, following the PR format.
 
-Reply with the PR number, the principles you followed, any choices you had to make and anything that has to be done by hand before it merges.
+Reply with:
+
+- the PR number
+- the principles you followed
+- any choices you had to make
+- anything that has to be done by hand before it merges
+- anything worth doing later that wasn't part of your change
 
 ## Take over
 

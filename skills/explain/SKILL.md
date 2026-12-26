@@ -14,4 +14,4 @@ Start with the answer in a sentence or two, the way you'd put it to a friend who
 
 Keep it short enough to read in under a minute, and leave out the history, the edge cases and the alternatives unless they change the answer. Follow the `wstack:humanize` skill for the wording.
 
-If they want to go deeper, or ask to be taught or walked through it, build it up one piece at a time. Stop after each piece so they can ask about it, follow one real example all the way through, and draw a small diagram when there are several parts to keep track of.
+If they want to go deeper, or ask to be taught or walked through it, build it up one piece at a time. Stop after each piece so they can ask about it. Follow one real example all the way through, and draw a small diagram when there are several parts to keep track of.

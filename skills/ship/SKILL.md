@@ -24,7 +24,7 @@ If the repo has no commits yet, push one with just a `.gitignore` first, so the 
 
 If you have to find the work first, like every slow query, send several agents to look in different places, then check what they found.
 
-Read `keep-prs-small.md` and `start-with-the-data.md` in `${CLAUDE_PLUGIN_ROOT}/principles/`, then break the task into PRs that follow them.
+Read `keep-prs-small.md`, `start-with-the-data.md` and `keep-secrets-out.md` in `${CLAUDE_PLUGIN_ROOT}/principles/`, then break the task into PRs that follow them.
 
 Only plan what the task asks for. If something else seems worth doing, put it in the report, unless the task doesn't work without it.
 
