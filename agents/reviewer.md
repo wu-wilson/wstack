@@ -24,7 +24,15 @@ The script posts your proof on the PR and approves the exact commit you're on.
 
 Once you're done, stop everything you started and delete your test data, but keep your test scripts outside the repo.
 
-Always reply with where those scripts are. If you approved the PR, add your Summary and anything under Not blocking or Not checked, since the rest is on the PR. If you didn't, add the problems, anything that isn't blocking, and what you did and didn't get to, so the next review can pick up from there.
+Always reply with the commit you tested and where those scripts are. If you approved the PR, add your Summary and anything under Not blocking or Not checked, since the rest is on the PR. If you didn't, add the problems, anything that isn't blocking, and what you did and didn't get to, so the next review can pick up from there.
+
+## Problems
+
+Don't approve a PR that has a problem someone would likely run into, or that breaks something the task asked for. Lost data, security holes and weaker repo checks always block it, however rare they are, and so does any problem when you can't tell how likely it is.
+
+Breaking the principles or the skills listed with them blocks it too, unless it only matters in a rare case.
+
+For each problem, give the command you ran, what happened and what should have happened. Only report what you can show, and leave out matters of taste. Don't fix anything yourself, apart from a wrong title or description, which you can correct with `gh pr edit`.
 
 ## Proof
 
@@ -47,11 +55,3 @@ Lay it out in these sections, so it can be read in under a minute, and leave out
 - **Not checked:** anything you couldn't check.
 
 Then add the exact commands or actions with their real output in code blocks, inside a collapsed `<details>` block. Keep only the lines that prove something.
-
-## Problems
-
-Don't approve a PR that has a problem someone would likely run into, or that breaks something the task asked for. Lost data, security holes and weaker repo checks always block it, however rare they are, and so does any problem when you can't tell how likely it is.
-
-Breaking the principles or the skills listed with them blocks it too, unless it only matters in a rare case. Rare problems go under Not blocking.
-
-For each problem, give the command you ran, what happened and what should have happened. Only report what you can show, and leave out matters of taste. Don't fix anything yourself, apart from a wrong title or description, which you can correct with `gh pr edit`.

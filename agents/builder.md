@@ -14,7 +14,7 @@ Whenever you finish testing, stop everything you started and delete your test da
 
 1. Fetch, then create a branch from the latest default branch.
 2. Make the change you were given and nothing unrelated. If the PR goes over the limit in `keep-prs-small.md` and can be split, stop and suggest how.
-3. Run the repo's own checks and the ones your principles and skills ask for, then try each path once the way a real user would, including the ones that fail. If it has a screen, look at how it first loads before you test anything else. Leave longer test runs to the reviewer.
+3. Run the repo's own checks and the ones your principles and skills ask for. Then try each path once the way a real user would, including the ones that fail, starting with how any screen first loads. Leave longer test runs to the reviewer.
 4. Fix what doesn't work.
 5. Commit, push your branch and open the PR with `gh pr create`, following the PR format.
 
@@ -38,7 +38,9 @@ Once it has merged, do the same with the default branch, try the change again an
 
 If you're given a PR that's already open, check it out with `gh pr checkout <pr> --detach` instead of creating a branch. Finish what's left, then push with `git push origin HEAD:<branch>`.
 
-If you're given a branch that was never pushed, create yours from it and copy over any uncommitted changes from its old worktree. If it was built on another PR's branch, `git merge-base` of the two gives you the commit it started from.
+If you're given a branch that was never pushed, create yours from it. If it was built on another PR's branch, run `git fetch origin pull/<that PR>/head`, then `git merge-base HEAD FETCH_HEAD` gives you the commit it started from.
+
+Either way, copy over any uncommitted changes from the old worktree first.
 
 ## Fix
 

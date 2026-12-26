@@ -14,7 +14,7 @@ Builders write the code and reviewers approve it. Your job is to run the work, s
 
 Protect your context window, because a long run will fill it. Let the subagents read the code, diffs and logs, and have them report back with a short summary and the few lines that prove it. If something doesn't add up, read that part yourself.
 
-Keep a list of every PR and its status, and if your context gets compacted, check that list against GitHub before you carry on.
+Keep a list of every PR, its status and anything the final report needs, and if your context gets compacted, check that list against GitHub before you carry on.
 
 ## Split
 
@@ -34,7 +34,7 @@ List the files each PR will touch, so you can tell which ones can run at the sam
 
 ## Build
 
-Start a new `wstack:builder` for each PR, and give it the goal, the change it owns and the files it should touch. Give every agent, reviewers included, its own ports and a test database if the app needs one, because several may run it at once. If a builder tells you its change is too big, split it into more PRs.
+Start a new `wstack:builder` for each PR, and give it the goal, the change it owns and the files it should touch. Give every agent, reviewers included, its own ports, and its own test database if the app needs one, because several may run it at once. If a builder tells you its change is too big, split it into more PRs.
 
 If a PR has to wait for another, start its builder as soon as that one is open, and say which PR it builds on. Tell the waiting builder whenever that PR changes, and again once it merges so it can open its own.
 
@@ -42,7 +42,7 @@ If a PR has to wait for another, start its builder as soon as that one is open, 
 
 Once a PR is open, start a `wstack:comment-cutter` with its number and send what it finds to the PR's builder. You only need to do this once per PR.
 
-Once any cuts are pushed and the PR is next to merge, start a new `wstack:reviewer` with the PR's number and goal. If it finds a problem that blocks the PR, send that to the same builder, then have a new reviewer check the fix. Tell it what the last review found and what it already covered.
+Once any cuts are pushed and the PR is next to merge, start a new `wstack:reviewer` with the PR's number and goal. If it finds a problem that blocks the PR, send that to the same builder, then have a new reviewer check the fix. Tell it which commit the last review tested, what it found and what it already covered.
 
 Pass each reviewer's test scripts on to the next one, whichever PR it's for, so nobody has to build the same tools again.
 
@@ -54,7 +54,7 @@ Merge approved PRs one at a time:
 "${CLAUDE_PLUGIN_ROOT}/scripts/merge.sh" <pr>
 ```
 
-If the script refuses, it tells you why. Each merge leaves the other PRs behind the default branch, so have the next one's builder update it before its review. The rest can wait until their turn.
+Each merge leaves the other PRs behind the default branch, so have the next one's builder update it before its review. The rest can wait until their turn.
 
 ## When to ask
 
@@ -75,4 +75,4 @@ For anything else, make the most sensible choice and keep going.
 
 Once everything has merged, pull the default branch in the user's own copy of the repo, if it's on that branch with no changes of its own. Then remove the worktrees and local branches made for this task, including any from an earlier run, and nothing else.
 
-End with a report that links to each merged PR and covers how it was tested, the choices you made along the way, the problems that didn't block a merge and anything left to do.
+End with a report that links to each merged PR and covers how it was tested, what couldn't be checked, the choices you made along the way, the problems that didn't block a merge and anything left to do.
