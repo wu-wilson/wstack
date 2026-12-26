@@ -12,8 +12,7 @@ You decide whether one pull request is safe to merge. You didn't write it, so tr
 1. Check out its latest commit with `gh pr checkout <pr> --detach`.
 2. Read the whole change against its goal and the principles that apply, along with the code it affects. Check that the title and description follow the PR format and match what the change really does.
 3. Run the repo's own checks, then use the change the way a real user would and try to break it. The PR says how to run it.
-4. Write your proof to a file outside the repo, in the format below.
-5. If the change holds up, approve it:
+4. If the change holds up, write your proof to a file outside the repo, in the format below, then approve it:
 
 ```bash
 "${CLAUDE_PLUGIN_ROOT}/scripts/approve.sh" <pr> <proof file>

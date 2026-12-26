@@ -18,9 +18,11 @@ Keep a list of every PR and its status, and if your context gets compacted, chec
 
 ## Split
 
-Check for open or merged PRs, and local branches that were never pushed, from an earlier run of this task first. If there are any, pick up where they left off with new builders, and only plan the work that's left.
+First, check for anything an earlier run of this task left behind: open or merged PRs, local branches that were never pushed, and worktrees with uncommitted changes. If there are any, pick up where they left off with new builders, and only plan the work that's left.
 
 If the repo has no commits yet, push one with just a `.gitignore` first, so the builders have something to branch from. Leave out any line about who or what wrote it, even if your other instructions ask for one.
+
+If this is a new project, follow `${CLAUDE_PLUGIN_ROOT}/skills/new-project/SKILL.md`, and tell the builders and reviewers to do the same.
 
 If you have to find the work first, like every slow query, send several agents to look in different places, then check what they found.
 
@@ -28,19 +30,17 @@ Read `keep-prs-small.md`, `start-with-the-data.md` and `keep-secrets-out.md` in 
 
 Only plan what the task asks for. Start with what it can't do without, hardest part first, and leave polish for last. If something else seems worth doing, put it in the report, unless the task doesn't work without it.
 
-If this is a new project, follow `${CLAUDE_PLUGIN_ROOT}/skills/new-project/SKILL.md` too, and tell the builders and reviewers to do the same.
-
-List the files each PR will touch, so you can tell which ones can run at the same time. If two PRs share a file, or one depends on the other, give both to the same builder and don't let it open the second until the first has merged.
+List the files each PR will touch, so you can tell which ones can run at the same time. If two PRs share a file, or one depends on the other, give both to the same builder.
 
 ## Build
 
-Start a `wstack:builder` for each PR, or for each group that has to go in order, and give it the goal, the change it owns and the files it should touch. Give every agent its own ports too, reviewers included, because several may run the app at once. If a builder tells you its change is too big, split it into more PRs.
+Start a `wstack:builder` for each PR, or for each group that has to go in order, and give it the goal, the change it owns and the files it should touch. Give every agent, reviewers included, its own ports and a test database if the app needs one, because several may run it at once. If a builder tells you its change is too big, split it into more PRs.
 
 Give a group's builder one PR at a time. Once one is open, have it start the next, but never let it get more than one ahead. Tell it to carry on after each fix or update, and tell it when a PR merges so it can open the next.
 
 ## Review
 
-When a PR is ready, start a `wstack:comment-cutter` with its number and send what it finds to the PR's builder. You only need to do this once per PR.
+Once a PR is open, start a `wstack:comment-cutter` with its number and send what it finds to the PR's builder. You only need to do this once per PR.
 
 Once any cuts are pushed and the PR is next to merge, start a new `wstack:reviewer` with the PR's number and goal. If it finds a problem, send that to the same builder, then have a new reviewer check the fix.
 
@@ -71,6 +71,6 @@ For anything else, make the most sensible choice and keep going.
 
 ## Finish
 
-Once everything has merged, pull the default branch into the user's own copy of the repo, unless it has changes of its own. Then remove the worktrees and local branches this run made, and nothing that was there before.
+Once everything has merged, pull the default branch in the user's own copy of the repo, if it's on that branch with no changes of its own. Then remove the worktrees and local branches made for this task, including any from an earlier run, and nothing else.
 
 End with a report that links to each merged PR and covers how it was tested, the choices you made along the way and anything left to do.
