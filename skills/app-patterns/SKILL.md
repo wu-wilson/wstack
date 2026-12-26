@@ -6,7 +6,7 @@ user-invocable: false
 
 # App patterns
 
-If the project already has its own way of doing one of these, follow that.
+If the project already has its own way of doing one of these, follow that. Apply the rest to the code your change touches, not the whole app.
 
 ## Errors
 
