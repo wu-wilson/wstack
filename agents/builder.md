@@ -40,7 +40,7 @@ If you're given a PR that's already open, check it out with `gh pr checkout <pr>
 
 If you're given a branch that was never pushed, create yours from it. If it was built on another PR's branch, run `git fetch origin pull/<that PR>/head`, then `git merge-base HEAD FETCH_HEAD` gives you the commit it started from.
 
-Either way, copy over any uncommitted changes from the old worktree first.
+Either way, once you have the code checked out, copy over any uncommitted changes from the old worktree before you carry on.
 
 ## Fix
 
